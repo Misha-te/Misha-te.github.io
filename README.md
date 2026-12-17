@@ -180,55 +180,11 @@ focus       = ["Machine Learning", "LLM Integration", "Responsible AI", "Data An
 - 🏫 **Campus Center Manager** — *Macalester College* (Sep 2025 – Present) · Support daily operations, events, and student/staff assistance
 - 🧮 **Mathematics & Swahili Teacher** — *Kenya* (Mar 2023 – Dec 2024) · Taught secondary students, mentored, and organized school events
 
----
-
-## 🎓 Currently Working On
-
-- 🏛️ **CS50** — Harvard's Intro to Computer Science · Strengthening fundamentals across languages and problem-solving
-- 🧠 **Machine Learning** — scikit-learn, model evaluation, feature engineering
-- 🐼 **Pandas & data wrangling** — cleaning, transforming, and analyzing real datasets
-- 📈 **Quantitative finance fundamentals** — how data drives decisions in markets
-- 🏥 **AI in healthcare** — how intelligent systems can improve patient outcomes
-
----
-
-## 📜 Certifications
-
-- 🤖 **Foundations of AI Engineering** — *CodePath* · Building real AI-powered applications and the engineering behind modern AI systems
-- 📋 **Project Management** — *Google (Coursera)* · Project planning, execution, and stakeholder management
-
----
-
-## 🎯 What I'm Building Toward
-
-- 🤖 ML applications in **finance** and **healthcare**
-- 📊 Quantitative research and data-driven decision making
-
----
-
-## ⚡ Fun Facts & Interests
-
-**Outside the code editor, you'll find me:**
-
-- 📖 Deep in a book — proud **book nerd**, always reading something
-- ⚖️ Watching **The Lincoln Lawyer** — procedural justice is genuinely fascinating to me
-- 🏰 Obsessed with **history** — civilizations, empires, how the world got here
-- 🎙️ Listening to **podcasts** — current favorites: *Piers Morgan Uncensored* and *Jubilee*
-- 📺 Rewatching my favorite shows on repeat:
-  - 🪓 **Vikings** — Ragnar Lothbrok is simply one of the greatest characters ever written. No debate.
-  - 🔒 **Prison Break** — the plot, the tension, the genius of Michael Scofield. Unmatched.
-- ⚽ **Soccer player** — Left Back, Right Back & Right Wing. 
-- 🌍 I speak **English, Swahili, and Dinka**
-
----
-
+mes
 
 
 ## 📫 Let's Connect
 
-<i>Let's connect, collaborate, and learn from each other — the best ideas grow when they're shared.</i>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20My%20Website-6C63FF?style=flat&logo=githubpages&logoColor=white)](https://misha-te.github.io/Personal-Portofolio-Website/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ngina%20Awan-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/ngina-awan-62b1b9283/)
 [![Email](https://img.shields.io/badge/Email-mawan%40macalester.edu-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mawan@macalester.edu)
 [![Gmail](https://img.shields.io/badge/Gmail-abramngina%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abramngina@gmail.com)
