@@ -1,4 +1,4 @@
-# MishaAwan.github.io
+
 <img src="images/profile.jpg" alt="Misha Awan" width="200" align="left" style="margin-right: 24px; border-radius: 8px;">
 
 # Misha Awan
