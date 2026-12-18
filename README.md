@@ -68,22 +68,18 @@ Explored 2019 Kenya census data to group counties with similar profiles and find
 
 ## Experience
 
-**St. Paul Neighborhood Network (SPNN)** · Media Center Intern
+**St. Paul Neighborhood Network (SPNN)** · Media Center Intern-Sept 2026-Present
 I work on data migration and technical projects, checking and cleaning records so they stay accurate and consistent.
 <!-- Add anything else you want to say here. -->
 
-**Mercor** · AI Fellow (Contract)
+**Mercor** · AI Fellow (Contract)-Jul 2026-Sept 2026
 I review and compare AI-generated work for accuracy and quality, and write clear feedback explaining why one response is better than another.
 
-**Macalester College** · Campus Center Manager
+**Macalester College** · Campus Center Manager- Sept 2025-Sept 2026
 <!-- Say a sentence or two about what you do here. -->
 
-**Jesuit Refugee Service, Kakuma, Kenya** · Teaching Assistant
+**Jesuit Refugee Service, Kakuma, Kenya** · Teaching Assistant-Mar 2023-Dec 2024
 I taught math, English, and introductory physics to 60+ students, led tutoring groups, and mentored 40 students as Peace Club leader.
-
----
-
-<sub>Want to chat about data, software, or research? [Email me](mailto:abramngina@gmail.com).</sub>
 
 
 ## 🛠️ Tech Stack
@@ -99,13 +95,9 @@ focus       = ["Machine Learning","Software Engineering", "Data Science"]
 
 ![Python](https://img.shields.io/badge/-Python-000000?style=for-the-badge&logo=Python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/-Java-000000?style=for-the-badge&logo=OpenJDK&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![R](https://img.shields.io/badge/-R-000000?style=for-the-badge&logo=R&logoColor=276DC3)
-![HTML5](https://img.shields.io/badge/-HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/-CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
 ![NumPy](https://img.shields.io/badge/-NumPy-000000?style=for-the-badge&logo=NumPy)
 ![Pandas](https://img.shields.io/badge/-Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=Flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
 
 **Tools & Environments**
@@ -117,18 +109,6 @@ focus       = ["Machine Learning","Software Engineering", "Data Science"]
 ![RStudio](https://img.shields.io/badge/-RStudio-000000?style=for-the-badge&logo=RStudio&logoColor=75AADB)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-000000?style=for-the-badge&logo=Jupyter&logoColor=F37626)
 
----
-
----
-
-## 💼 Experience
-
-- 🤖 **AI Quality Assurance** — *Independent Contractor* (Jul 2026 – Present) · Evaluate AI model outputs for quality and instruction adherence via Mercor & Handshake AI
-- 🏫 **Campus Center Manager** — *Macalester College* (Sep 2025 – Present) · Support daily operations, events, and student/staff assistance
-- 🧮 **Mathematics & Swahili Teacher** — *Kenya* (Mar 2023 – Dec 2024) · Taught secondary students, mentored, and organized school events
-
-mes
-
 
 ## 📫 Let's Connect
 
@@ -137,7 +117,6 @@ mes
 [![Gmail](https://img.shields.io/badge/Gmail-abramngina%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abramngina@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Misha--te-181717?style=flat&logo=github&logoColor=white)](https://github.com/Misha-te)
 
----
 
 *Open to internships and research opportunities*
 
