@@ -1,122 +1,131 @@
-
-<img src="images/profile.jpg" alt="Misha Awan" width="200" align="left" style="margin-right: 24px; border-radius: 8px;">
-
 # Misha Awan
 
-**Computer Science & Statistics double major · Macalester College · Sophomore**
+**Computer Science & Statistics Student · Macalester College**
 
-I'm a computer science and statistics student at Macalester College in Saint Paul, MN. I like turning messy data into useful models and building small software projects along the way.
+I'm a Computer Science and Statistics student at Macalester College in Saint Paul, Minnesota. I'm interested in software engineering, machine learning, and data science. I enjoy solving problems through programming, exploring patterns in data, and building practical applications. My projects span statistical modeling, machine learning, and software development.
 
-<!-- Add 1-2 more sentences from your LinkedIn here (interests, what you enjoy, where you're from). -->
-
-[📄 View my resume](Misha_Awan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/misha-awan-62b1b9283/) · [GitHub](https://github.com/misha-te) · [Email](mailto:abramngina@gmail.com)
-
-<br clear="left">
+[📄 View My Resume](Misha_Awan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/misha-awan-62b1b9283/) · [GitHub](https://github.com/misha-te) · [Email](mailto:mawan@macalester.edu)
 
 ---
 
-## What I'm working on
+## What I'm Working Toward
 
-Right now I'm building my skills in different areas and looking for an **internship in data science or software engineering**. I'm also interested in **research internships**.
+I'm continuing to develop my skills in software engineering, statistical learning, and applied machine learning. I'm currently interested in **software engineering, data science, and research internships** where I can apply programming and analytical methods to practical problems.
 
 ---
 
 ## Projects
 
-### Data-focused projects
+### Data Science & Machine Learning
 
 **1. NYC Airbnb Price Predictor**
-Predicted listing prices from 32 predictors, using KNN imputation for missing values. Compared linear regression and LASSO, and chose LASSO, which kept 18 predictors. Location mattered most: Midtown Manhattan listings priced higher than Long Island ones.
-*Supervised learning · linear regression · LASSO · KNN imputation · R / RStudio*
-<!-- Add repo link: [Code](https://github.com/misha-te/...) -->
+
+Developed predictive models to estimate New York City Airbnb listing prices using 32 predictors. Applied KNN imputation to handle missing values and compared linear regression with LASSO regression. Selected LASSO, which retained 18 predictors. The analysis highlighted the importance of location, with Midtown Manhattan listings commanding higher predicted prices than Long Island listings.
+
+*Technologies & Methods:* R, RStudio, tidymodels, KNN imputation, linear regression, LASSO, supervised learning.
 
 **2. Premier League Data Analysis**
-<!-- Write 1-2 sentences: the question you asked, the data you used, what you found. -->
-*<!-- Tools and methods, e.g. R / RStudio, ... -->*
 
-**3. Kenya Population Analysis (2019 Census)**
-Explored 2019 Kenya census data to group counties with similar profiles and find the main patterns behind them.
-*Clustering (k-means, hierarchical) · PCA · PCR · R / RStudio*
-<!-- Add repo link -->
+An exploratory data analysis project examining patterns in Premier League data.
 
-### Software engineering projects
+*Technologies & Methods:* To be completed based on the actual analysis.
 
-**[Hand-Drawn Gesture Recognizer](https://github.com/mac-comp128-f26/mac-comp128-f26-hw1-misha-te)** — Gesture Recognition from Hand-Drawn Strokes · Java · Algorithms · Data Structures · JUnit  
- > - Implemented the $1 Unistroke Recognizer from the paper "Gestures Without Libraries, Toolkits or Training: A $1 Recognizer for User Interface Prototypes" in Java, classifying hand-drawn strokes by comparing them against stored templates and returning a match score
->  - Built the preprocessing pipeline — resampling to 64 points, rotating by the indicative angle, scaling, and translating — so gestures match regardless of size, position, or orientation, using stacks, queues, and deques 
->  - Wrote path-distance and path-length methods, and added template management so users can draw a shape, save it as a template, and see the closest match in a GUI that displays the best match and its score 
->  - Debugged shared-state and off-by-one errors and verified each step with JUnit tests (resampling, rotation, centroid, and distance)
+**3. Kenya Population Analysis — 2019 Census**
 
-**[PawPal](https://github.com/Misha-te/Pawpal-Pet_Management_System)** — Pet Management System · Python · Streamlit
-[![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Misha-te/Pawpal-Pet_Management_System)
-> - Built a Streamlit-powered multi-pet care planner that generates optimized daily schedules from task priorities and recurrence rules
-> - Implemented conflict detection across overlapping tasks and persistent JSON storage to keep schedules across sessions
+Analyzed Kenya's 2019 census data to explore similarities between counties and identify underlying population patterns. Applied clustering methods to group counties with similar characteristics and used dimensionality reduction to examine the main sources of variation.
 
-**[The Scrambled](https://github.com/Misha-te/TheScrambled)** — Multiplayer Word Game · Python · Tkinter
-[![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Misha-te/TheScrambled)
-> - Built a 2–5 player GUI-based word game with randomized word selection, modular architecture, and real-time score tracking
-> - Structured codebase into 4 modular components to improve maintainability and simulate production-level code organization
-> - Resolved a shuffle edge case for short words by restricting the word bank to 6+ letter entries
+*Technologies & Methods:* R, RStudio, k-means clustering, hierarchical clustering, PCA, principal component regression.
 
-**[Minesweeper-Inspired Grid Game](https://github.com/mac-comp127-s26/project-mine-game)** — Java · OOP · Event Handling
-[![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/mac-comp127-s26/project-mine-game)
-> - Developed an interactive tile-based game applying OOP principles including encapsulation and modular class structure
-> - Implemented mouse event handling and dynamic visual feedback enabling real-time game state updates
-> - Collaborated with 2+ teammates using Git and GitHub to coordinate feature development and resolve merge conflicts
+### Software Engineering
+
+**[Hand-Drawn Gesture Recognizer](https://github.com/mac-comp128-f26/mac-comp128-f26-hw1-misha-te)**  
+*Gesture Recognition from Hand-Drawn Strokes · Java*
+
+Implemented the $1 Unistroke Recognizer based on the research paper *Gestures Without Libraries, Toolkits or Training: A $1 Recognizer for User Interface Prototypes*.
+
+- Implemented a gesture-recognition algorithm that compares hand-drawn strokes against stored templates and returns similarity scores.
+- Built a preprocessing pipeline involving resampling to 64 points, rotation, scaling, and translation to make gesture recognition independent of size, position, and orientation.
+- Implemented path-distance and path-length calculations, along with template management and a graphical interface.
+- Used stacks, queues, and deques while developing the implementation and wrote JUnit tests to verify key algorithmic components.
+
+*Technologies:* Java, algorithms, data structures, JUnit.
+
+**[PawPal](https://github.com/Misha-te/Pawpal-Pet_Management_System)**  
+*Pet Management System · Python · Streamlit*
+
+Built a multi-pet care planner that generates daily schedules based on task priorities and recurrence rules.
+
+- Developed scheduling functionality to organize recurring pet-care activities.
+- Implemented conflict detection for overlapping tasks.
+- Added persistent JSON storage to retain schedules between sessions.
+
+*Technologies:* Python, Streamlit, JSON, scheduling algorithms.
+
+**[The Scrambled](https://github.com/Misha-te/TheScrambled)**  
+*Multiplayer Word Game · Python · Tkinter*
+
+Developed a graphical word game supporting 2–5 players, featuring randomized word selection and real-time score tracking.
+
+- Organized the application into four modular components to improve maintainability.
+- Implemented multiplayer gameplay and score management.
+- Resolved a word-shuffling edge case by restricting the word bank to entries containing at least six letters.
+
+*Technologies:* Python, Tkinter, GUI development, modular programming.
+
+**[Minesweeper-Inspired Grid Game](https://github.com/mac-comp127-s26/project-mine-game)**  
+*Java · Object-Oriented Programming*
+
+Developed an interactive tile-based game using object-oriented programming principles.
+
+- Applied encapsulation and modular class design.
+- Implemented mouse-event handling and dynamic visual feedback for game-state updates.
+- Collaborated with teammates using Git and GitHub for feature development and merge-conflict resolution.
+
+*Technologies:* Java, OOP, event handling, Git, GitHub.
 
 ---
 
 ## Experience
 
-**St. Paul Neighborhood Network (SPNN)** · Media Center Intern-Sept 2026-Present
-I work on data migration and technical projects, checking and cleaning records so they stay accurate and consistent.
-<!-- Add anything else you want to say here. -->
+**St. Paul Neighborhood Network (SPNN)**  
+*Media Center Intern · September 2026–Present*
 
-**Mercor** · AI Fellow (Contract)-Jul 2026-Sept 2026
-I review and compare AI-generated work for accuracy and quality, and write clear feedback explaining why one response is better than another.
+Work on data migration and technical projects, validating and cleaning records to maintain data accuracy and consistency.
 
-**Macalester College** · Campus Center Manager- Sept 2025-Sept 2026
-<!-- Say a sentence or two about what you do here. -->
+**Mercor**  
+*AI Fellow · July 2026–September 2026*
 
-**Jesuit Refugee Service, Kakuma, Kenya** · Teaching Assistant-Mar 2023-Dec 2024
-I taught math, English, and introductory physics to 60+ students, led tutoring groups, and mentored 40 students as Peace Club leader.
+Reviewed and evaluated AI-generated responses for accuracy and quality. Compared outputs and provided structured feedback explaining differences in response quality.
 
+**Macalester College**  
+*Campus Center Manager · September 2025–September 2026*
 
-## 🛠️ Tech Stack
+**Jesuit Refugee Service — Kakuma, Kenya**  
+*Teaching Assistant · March 2023–December 2024*
 
-```python
-languages   = ["Python (NumPy, Pandas)", "Java", "R"]
-frameworks  = ["Flask", "Streamlit"]
-tools       = ["Git/GitHub", "VS Code", "PyCharm", "RStudio"]
-focus       = ["Machine Learning","Software Engineering", "Data Science"]
-```
+Taught mathematics, English, and introductory physics to more than 60 students. Led tutoring groups and mentored 40 students as a Peace Club leader.
 
-**Languages & Libraries**
+---
 
-![Python](https://img.shields.io/badge/-Python-000000?style=for-the-badge&logo=Python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/-Java-000000?style=for-the-badge&logo=OpenJDK&logoColor=white)
-![R](https://img.shields.io/badge/-R-000000?style=for-the-badge&logo=R&logoColor=276DC3)
-![NumPy](https://img.shields.io/badge/-NumPy-000000?style=for-the-badge&logo=NumPy)
-![Pandas](https://img.shields.io/badge/-Pandas-000000?style=for-the-badge&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/-Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FF4B4B)
+## Technical Skills
 
-**Tools & Environments**
+**Programming Languages:** Python, Java, R
 
-![Git](https://img.shields.io/badge/-Git-000000?style=for-the-badge&logo=Git)
-![GitHub](https://img.shields.io/badge/-GitHub-000000?style=for-the-badge&logo=Github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-000000?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
-![PyCharm](https://img.shields.io/badge/-PyCharm-000000?style=for-the-badge&logo=PyCharm&logoColor=white)
-![RStudio](https://img.shields.io/badge/-RStudio-000000?style=for-the-badge&logo=RStudio&logoColor=75AADB)
-![Jupyter](https://img.shields.io/badge/-Jupyter-000000?style=for-the-badge&logo=Jupyter&logoColor=F37626)
+**Libraries & Frameworks:** NumPy, Pandas, Streamlit, Flask, Tkinter
 
+**Data Science & Statistics:** Statistical modeling, supervised learning, LASSO, KNN imputation, PCA, clustering, principal component regression
 
-## 📫 Let's Connect
+**Tools:** Git, GitHub, VS Code, PyCharm, RStudio, Jupyter Notebook
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ngina%20Awan-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/ngina-awan-62b1b9283/)
-[![Email](https://img.shields.io/badge/Email-mawan%40macalester.edu-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mawan@macalester.edu)
-[![Gmail](https://img.shields.io/badge/Gmail-abramngina%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:abramngina@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Misha--te-181717?style=flat&logo=github&logoColor=white)](https://github.com/Misha-te)
+---
 
+## Let's Connect
 
-*Open to internships and research opportunities*
+I'm interested in connecting with people working in software engineering, data science, machine learning, and applied research.
 
+- **Macalester Email:** [mawan@macalester.edu](mailto:mawan@macalester.edu)
+- **Personal Email:** [abramngina@gmail.com](mailto:abramngina@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/misha-awan-62b1b9283/)
+- **GitHub:** [Explore my projects](https://github.com/misha-te)
+
+*Open to internship and research opportunities.*
