@@ -8,6 +8,20 @@ I'm a Computer Science and Statistics student at Macalester College in Saint Pau
 
 [📄 View My Resume](Misha_Awan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/misha-awan-62b1b9283/) · [GitHub](https://github.com/misha-te) · [Email](mailto:mawan@macalester.edu)
 
+## Portfolio Website
+
+The portfolio is available at **[misha-te.github.io](https://misha-te.github.io/)**.
+
+The site uses a clean, light portfolio layout with a dedicated section for my introduction and about page, technical skills, projects, additional projects, experience, interests, and contact links.
+
+### Website Sections
+
+- **Home & About:** Profile introduction and a short overview of my background.
+- **Technical Skills:** Programming languages, libraries, data science methods, and current learning interests.
+- **Projects:** Software, recommendation, social platform, and machine learning projects.
+- **More Projects:** Additional games and data analysis work.
+- **Experience & Contact:** Work experience, current learning, interests, and social links.
+
 <br clear="left">
 
 <nav aria-label="Main navigation">
