@@ -9,146 +9,115 @@
   </head>
   <body>
     <main class="site-shell">
-      <div class="browser-bar" aria-hidden="true">
-        <span></span><span></span><span></span>
-      </div>
+      <header class="nav-wrap">
+        <a class="brand" href="#home">Misha Awan</a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a class="active" href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
 
-      <div class="page">
-        <header class="nav-wrap">
-          <a class="brand" href="#home" aria-label="Misha Awan home">
-            <span class="brand-mark"></span>
-          </a>
-
-          <nav class="nav-links" aria-label="Main navigation">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Portfolio</a>
-            <a href="#contact">Contact</a>
-          </nav>
-        </header>
-
-        <section class="hero" id="home">
-          <aside class="social-links" aria-label="Social links">
-            <a href="https://www.linkedin.com/in/misha-awan-62b1b9283/" aria-label="LinkedIn" target="_blank" rel="noreferrer">in</a>
-            <a href="https://github.com/misha-te" aria-label="GitHub" target="_blank" rel="noreferrer">GH</a>
-            <a href="mailto:mawan@macalester.edu" aria-label="Email">@</a>
-          </aside>
-
-          <div class="hero-copy">
-            <p class="eyebrow">Computer Science &amp; Statistics</p>
-            <h1>I'm a <span>Software<br>Developer</span></h1>
-            <p class="intro">
-              Student at Macalester College, focused on software engineering,
-              machine learning, and data science.
-            </p>
-            <a class="learn-button" href="#about">Learn more</a>
+      <section class="hero" id="home">
+        <div class="portrait-wrap">
+          <div class="portrait-panel">
+            <img src="images/profile.jpg" alt="Misha Awan">
           </div>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow">Hi, I'm</p>
+          <h1>Misha Awan</h1>
+          <p class="subtitle">CS <span>•</span> Statistics <span>|</span> Macalester College</p>
+          <p class="intro">I'm a sophomore at Macalester College, passionate about building technology that creates real-world impact. I'm interested in software engineering, machine learning, and using tech to empower communities</p>
+          <div class="social-links" aria-label="Social links">
+            <a href="https://github.com/misha-te" aria-label="GitHub" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .7a11.3 11.3 0 0 0-3.57 22c.57.1.78-.24.78-.54v-2.1c-3.18.69-3.85-1.35-3.85-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.24 3.33.95.1-.74.4-1.24.73-1.53-2.54-.29-5.21-1.27-5.21-5.65 0-1.25.44-2.27 1.17-3.07-.12-.29-.51-1.45.11-3.03 0 0 .96-.31 3.13 1.17A10.9 10.9 0 0 1 12 6.04c.97 0 1.94.13 2.85.38 2.17-1.48 3.12-1.17 3.12-1.17.62 1.58.23 2.74.12 3.03.73.8 1.17 1.82 1.17 3.07 0 4.39-2.68 5.36-5.23 5.64.41.36.78 1.06.78 2.13v3.04c0 .3.21.65.79.54A11.3 11.3 0 0 0 12 .7Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/misha-awan-62b1b9283/" aria-label="LinkedIn" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.3 3.9A2.4 2.4 0 1 1 5.3 8.7a2.4 2.4 0 0 1 0-4.8ZM3.2 10h4.2v10.8H3.2V10Zm6.7 0h4v1.48h.06c.56-1.06 1.93-2.17 3.97-2.17 4.25 0 5.04 2.8 5.04 6.44v5.05h-4.2v-4.48c0-1.07-.02-2.44-1.49-2.44-1.49 0-1.72 1.16-1.72 2.36v4.56H11.9V10Z"/></svg>
+            </a>
+            <a href="mailto:mawan@macalester.edu" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h16a2 2 0 0 0 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+            </a>
+          </div>
+        </div>
+      </section>
 
-          <div class="portrait-wrap">
-            <div class="portrait-panel">
-              <img src="images/profile.jpg" alt="Misha Awan">
+      <section class="content-section skills-section" id="skills">
+        <h2>Technical Skills</h2>
+        <div class="three-column-grid">
+          <article>
+            <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg>
+            <h3>Programming Languages</h3>
+            <p>Python <span>•</span> Java <span>•</span> SQL <span>•</span> R</p>
+          </article>
+          <article>
+            <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5A3.5 3.5 0 1 0 12 8a3.5 3.5 0 0 0 0 7.5ZM19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.79 1.79-.06-.06A1.7 1.7 0 0 0 16.07 18a1.7 1.7 0 0 0-1.03 1.55v.15h-2.53v-.15A1.7 1.7 0 0 0 11.48 18a1.7 1.7 0 0 0-1.88.34l-.06.06-1.79-1.79.06-.06A1.7 1.7 0 0 0 8.48 15a1.7 1.7 0 0 0-1.55-1.03H6.8v-2.53h.15A1.7 1.7 0 0 0 8.48 10.4a1.7 1.7 0 0 0-.67-1.88l-.06-.06 1.79-1.79.06.06A1.7 1.7 0 0 0 11.48 7a1.7 1.7 0 0 0 1.03-1.55v-.15h2.53v.15A1.7 1.7 0 0 0 16.07 7a1.7 1.7 0 0 0 1.88-.67l.06-.06 1.79 1.79-.06.06a1.7 1.7 0 0 0-.67 1.88A1.7 1.7 0 0 0 20.62 11h.15v2.53h-.15A1.7 1.7 0 0 0 19.4 15Z"/></svg>
+            <h3>Technical Skills</h3>
+            <p>Data Structures <span>•</span> Algorithms <span>•</span> Git<br>Data Analysis <span>•</span> Web Development</p>
+          </article>
+          <article>
+            <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20V10h4v10H3Zm7 0V4h4v16h-4Zm7 0V7h4v13h-4Z"/></svg>
+            <h3>Machine Learning &amp; Data Science</h3>
+            <p>Scikit-learn <span>•</span> TensorFlow <span>•</span> Pandas<br>NumPy <span>•</span> Statistical Modeling</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section" id="projects">
+        <h2>Projects</h2>
+        <div class="three-column-grid project-grid">
+          <article>
+            <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>
+            <h3>NYC Airbnb Price Prediction</h3>
+            <p>A machine learning project to predict Airbnb prices in New York City using real estate and location data.</p>
+            <a href="https://github.com/misha-te" target="_blank" rel="noreferrer">View Project <span>→</span></a>
+          </article>
+          <article>
+            <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M7 12c2-4 8-4 10 0M12 7v10"/></svg>
+            <h3>Premier League Analysis</h3>
+            <p>Exploratory data analysis and visualizations of Premier League performance, including team stats and trends.</p>
+            <a href="https://github.com/misha-te" target="_blank" rel="noreferrer">View Project <span>→</span></a>
+          </article>
+          <article>
+            <svg class="section-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V9h4v11H4Zm6 0V3h4v17h-4Zm6 0v-6h4v6h-4Z"/></svg>
+            <h3>Kakuma Financial Compass</h3>
+            <p>A financial literacy program designed to empower Kakuma youth with essential money management skills.</p>
+            <a href="https://github.com/misha-te" target="_blank" rel="noreferrer">View Project <span>→</span></a>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section bottom-section" id="experience">
+        <div class="experience-column">
+          <h2>Experience</h2>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7V5h6v2M4 7h16v12H4V7Zm0 5h16"/></svg>
+            <div>
+              <h3>Blank Mental - Macalester Connect</h3>
+              <p>AI Platform Design Intern</p>
+              <span>Winter 2026 – Present</span>
             </div>
-          </div>
-        </section>
-
-        <section class="content-section" id="about">
-          <p class="section-kicker">About Me</p>
-          <h2>Building practical, thoughtful solutions.</h2>
-          <p>
-            I'm a Computer Science and Statistics student in Saint Paul, Minnesota.
-            I enjoy solving problems through programming, exploring patterns in data,
-            and developing applications across machine learning and software engineering.
-          </p>
-        </section>
-
-        <section class="content-section" id="projects">
-          <p class="section-kicker">Selected Work</p>
-          <h2>Projects</h2>
-          <div class="project-grid">
-            <article>
-              <span>01</span>
-              <h3>NYC Airbnb Price Predictor</h3>
-              <p>Built predictive models to estimate NYC Airbnb prices using 32 listing characteristics. Compared linear regression and LASSO, then used 18 retained predictors to interpret important pricing factors.</p>
-              <small>R · RStudio · Tidymodels · KNN imputation · Linear regression · LASSO</small>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>PawPal</h3>
-              <p>Developed a multi-pet care planner that creates daily schedules from recurring tasks and priorities. Implemented overlapping-task detection and persistent JSON storage between sessions.</p>
-              <small>Python · Streamlit · JSON</small>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>The Scrambled</h3>
-              <p>Created a graphical multiplayer word game for two to five players with randomized words, turn-based score tracking, and a modular Tkinter interface.</p>
-              <small>Python · Tkinter · Modular programming · GUI</small>
-            </article>
-          </div>
-        </section>
-
-        <section class="content-section skills-section" id="skills">
-          <p class="section-kicker">Capabilities</p>
-          <h2>Technical Skills</h2>
-          <div class="skills-grid">
-            <article>
-              <span>01</span>
-              <h3>Programming Languages</h3>
-              <p>Python</p>
-              <p>Java</p>
-              <p>R</p>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>Technical Skills</h3>
-              <p>Git · GitHub</p>
-              <p>Streamlit · Flask · Tkinter</p>
-              <p>NumPy · Pandas</p>
-              <p>VS Code · PyCharm · RStudio · Jupyter Notebook</p>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>Machine Learning &amp; Data Science</h3>
-              <p>Linear regression · LASSO</p>
-              <p>KNN imputation · Supervised learning</p>
-              <p>PCA · Clustering · Principal component regression</p>
-              <p>Statistical modeling · Data analysis</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="content-section experience-section" id="experience">
-          <p class="section-kicker">Experience</p>
-          <h2>Where I've contributed.</h2>
-          <div class="experience-list">
-            <article>
-              <p>2026–Present</p>
-              <h3>Media Center Intern</h3>
-              <span>St. Paul Neighborhood Network</span>
-            </article>
-            <article>
-              <p>2026</p>
-              <h3>AI Fellow</h3>
-              <span>Mercor</span>
-            </article>
-            <article>
-              <p>2025–2026</p>
-              <h3>Campus Center Manager</h3>
-              <span>Macalester College</span>
-            </article>
-          </div>
-        </section>
-
-        <footer class="content-section contact-section" id="contact">
-          <p class="section-kicker">Contact</p>
-          <h2>Let's work together.</h2>
-          <a href="mailto:mawan@macalester.edu">mawan@macalester.edu</a>
-          <div class="footer-links">
-            <a href="https://www.linkedin.com/in/misha-awan-62b1b9283/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a href="https://github.com/misha-te" target="_blank" rel="noreferrer">GitHub</a>
-            <a href="Misha_Awan_Resume.pdf">Resume</a>
-          </div>
-        </footer>
-      </div>
+          </article>
+        </div>
+        <div class="contact-column" id="contact">
+          <h2>Contact</h2>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3V5Zm0 1 9 7 9-7"/></svg>
+            <div>
+              <h3>Get in touch!</h3>
+              <p>Feel free to reach out for collaborations, opportunities, or just to say hi.</p>
+              <div class="contact-links">
+                <a href="https://github.com/misha-te" aria-label="GitHub" target="_blank" rel="noreferrer">GH</a>
+                <a href="https://www.linkedin.com/in/misha-awan-62b1b9283/" aria-label="LinkedIn" target="_blank" rel="noreferrer">in</a>
+                <a href="mailto:mawan@macalester.edu" aria-label="Email">@</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
   </body>
 </html>
