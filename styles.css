@@ -65,7 +65,7 @@ a {
 .nav-wrap {
   height: 96px;
   display: grid;
-  grid-template-columns: 180px 1fr 180px;
+  grid-template-columns: 180px 1fr;
   align-items: center;
   padding: 0 58px;
 }
@@ -109,7 +109,6 @@ a {
   color: var(--coral);
 }
 
-.hire-button,
 .learn-button {
   display: inline-flex;
   align-items: center;
@@ -122,13 +121,6 @@ a {
   transition: transform 160ms ease, background 160ms ease;
 }
 
-.hire-button {
-  width: 118px;
-  height: 48px;
-  justify-self: end;
-}
-
-.hire-button:hover,
 .learn-button:hover {
   background: #f6535d;
   transform: translateY(-2px);
@@ -311,6 +303,45 @@ a {
   line-height: 1.5;
 }
 
+.skills-section {
+  background: #fbfcfe;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 38px;
+}
+
+.skills-grid article {
+  min-height: 300px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--white);
+}
+
+.skills-grid article > span {
+  color: var(--coral);
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.skills-grid h3 {
+  min-height: 58px;
+  margin: 24px 0 18px;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.skills-grid p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
 .experience-list {
   display: grid;
   gap: 0;
@@ -369,7 +400,7 @@ a {
   }
 
   .nav-wrap {
-    grid-template-columns: 110px 1fr 130px;
+    grid-template-columns: 110px 1fr;
     padding: 0 30px;
   }
 
@@ -432,10 +463,6 @@ a {
     font-size: 13px;
   }
 
-  .hire-button {
-    display: none;
-  }
-
   .hero {
     min-height: auto;
     grid-template-columns: 1fr;
@@ -483,6 +510,18 @@ a {
 
   .project-grid {
     grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid article {
+    min-height: 0;
+  }
+
+  .skills-grid h3 {
+    min-height: 0;
   }
 
   .project-grid p {
