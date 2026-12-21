@@ -10,6 +10,13 @@ I'm a Computer Science and Statistics student at Macalester College in Saint Pau
 
 <br clear="left">
 
+<nav aria-label="Main navigation">
+  <a href="/">Home</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#experience">Experience</a> ·
+  <a href="#contact">Contact</a>
+</nav>
+
 ---
 
 ## What I'm Working Toward
@@ -123,6 +130,7 @@ Taught mathematics, English, and introductory physics to more than 60 students. 
 
 ---
 
+<a id="contact"></a>
 ## Let's Connect
 
 I'm interested in connecting with people working in software engineering, data science, machine learning, and applied research.
