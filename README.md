@@ -6,7 +6,7 @@
 
 I'm a Computer Science and Statistics student at Macalester College in Saint Paul, Minnesota. I'm interested in software engineering, machine learning, and data science. I enjoy solving problems through programming, exploring patterns in data, and building practical applications. My projects span statistical modeling, machine learning, and software development.
 
-[📄 View My Resume](Misha_Awan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/misha-awan-62b1b9283/) · [GitHub](https://github.com/misha-te) · [Email](mailto:mawan@macalester.edu)
+[📄 View My Resume](assets/Misha_Awan_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/misha-awan-62b1b9283/) · [GitHub](https://github.com/misha-te) · [Email](mailto:mawan@macalester.edu)
 
 ## Portfolio Website
 
